@@ -49,7 +49,9 @@ El proyecto consume directamente el endpoint público de CoinGecko (`https://api
 
 ## Despliegue
 
-- **URL pública en Vercel:** `https://pulso-abierto-react.vercel.app` *(reemplazar por el enlace exacto generado por Vercel al vincular el repositorio)*
+- **URL pública en Vercel:** `https://pulso-abierto-react-flame.vercel.app
+## github : https://github.com/bellodii/pulso-abierto-react
+
 
 ## Mejora de mantenibilidad (Actividad 4)
 
